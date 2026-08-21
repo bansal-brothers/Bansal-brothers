@@ -1,0 +1,1 @@
+const menu=document.querySelector('.menu');const nav=document.querySelector('.nav nav');if(menu){menu.addEventListener('click',()=>{nav.style.display=nav.style.display==='flex'?'none':'flex';nav.style.position='absolute';nav.style.top='64px';nav.style.left='0';nav.style.right='0';nav.style.padding='18px 5%';nav.style.background='#04101f';nav.style.flexDirection='column';});}
